@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/STRING_TEST/STRING_TEST.iml" filepath="$PROJECT_DIR$/STRING_TEST/STRING_TEST.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TEST_STRINGS/TEST_STRINGS.iml" filepath="$PROJECT_DIR$/TEST_STRINGS/TEST_STRINGS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hello-java.iml" filepath="$PROJECT_DIR$/hello-java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/test/test.iml" filepath="$PROJECT_DIR$/test/test.iml" />
+    </modules>
+  </component>
+</project>
